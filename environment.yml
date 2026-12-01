@@ -1,0 +1,28 @@
+name: envds
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  # core data
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - lightgbm
+  # geospatial
+  - geopandas
+  - shapely
+  - pyproj
+  - rasterio
+  - rasterstats
+  - xarray
+  - rioxarray
+  - netcdf4
+  - folium
+  - mapclassify
+  # Google Earth Engine
+  - earthengine-api
+  - geemap
+  # notebooks
+  - jupyterlab
+  - ipykernel
